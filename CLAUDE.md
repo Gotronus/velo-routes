@@ -48,3 +48,4 @@ Toujours passer par `py.bat` : il règle le PATH d'Anaconda (sinon le module `ss
 6. L'appli affiche « © contributeurs OpenStreetMap » (licence ODbL) et cite la source du relief.
 7. Messages de commit en français, à l'impératif, comme dans l'historique.
 8. Avant une PR : agent `testeur`, puis agent `relecteur`.
+9. Un hook relance `py.bat tests\test_stretches.py` après chaque modification d'un `.py` de `src/` ou `tests/`. S'il signale « Les tests ne passent plus », corriger avant de continuer.
